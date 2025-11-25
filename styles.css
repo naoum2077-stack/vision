@@ -1,0 +1,223 @@
+/*
+ * Enhanced Styling for AI-Powered Trading Analysis System
+ */
+
+:root {
+  --primary-dark: #0a0a1a;
+  --secondary-dark: #121230;
+  --neon-purple: #bc00ff;
+  --neon-blue: #0077ff;
+  --neon-green: #00ff9d;
+  --neon-red: #ff0055;
+  --text-light: #e0e0ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, var(--primary-dark), var(--secondary-dark));
+  color: var(--text-light);
+  font-family: 'Roboto', sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  padding: 30px 0;
+  border-bottom: 2px solid var(--neon-purple);
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.header h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, var(--neon-purple), var(--neon-blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 10px rgba(188, 0, 255, 0.3);
+  letter-spacing: 2px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.upload-section {
+  background: rgba(18, 18, 48, 0.7);
+  border: 1px solid var(--neon-purple);
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 20px rgba(188, 0, 255, 0.2);
+}
+
+.section-title {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--neon-blue);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.upload-area {
+  border: 2px dashed var(--neon-purple);
+  border-radius: 10px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.upload-area:hover {
+  border-color: var(--neon-blue);
+  background: rgba(188, 0, 255, 0.1);
+}
+
+.upload-area i {
+  font-size: 3rem;
+  color: var(--neon-purple);
+  margin-bottom: 15px;
+}
+
+.upload-btn {
+  background: linear-gradient(90deg, var(--neon-purple), var(--neon-blue));
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(188, 0, 255, 0.4);
+}
+
+.upload-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(188, 0, 255, 0.6);
+}
+
+.result-section {
+  background: rgba(18, 18, 48, 0.7);
+  border: 1px solid var(--neon-blue);
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 20px rgba(0, 119, 255, 0.2);
+  display: none;
+}
+
+.chart-display {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.chart-image {
+  max-width: 100%;
+  border: 1px solid var(--neon-green);
+  border-radius: 5px;
+  max-height: 400px;
+}
+
+.analysis-result {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.prediction {
+  font-size: 1.8rem;
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.buy {
+  color: var(--neon-green);
+  text-shadow: 0 0 10px rgba(0, 255, 157, 0.5);
+}
+
+.sell {
+  color: var(--neon-red);
+  text-shadow: 0 0 10px rgba(255, 0, 85, 0.5);
+}
+
+.confidence {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.entry-time {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.timer {
+  text-align: center;
+  font-size: 1.5rem;
+  font-family: 'Orbitron', sans-serif;
+  color: var(--neon-green);
+  margin-top: 20px;
+}
+
+.api-section {
+  background: rgba(18, 18, 48, 0.7);
+  border: 1px solid var(--neon-green);
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0, 255, 157, 0.2);
+  text-align: center;
+}
+
+.api-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--neon-green);
+  border-radius: 5px;
+  color: var(--text-light);
+  font-family: 'Roboto', sans-serif;
+}
+
+.api-form button {
+  background: linear-gradient(90deg, var(--neon-green), var(--neon-blue));
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 30px;
+  border-top: 1px solid var(--neon-purple);
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .upload-area {
+    padding: 20px;
+  }
+}

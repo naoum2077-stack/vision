@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Trading Analysis System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI-Powered Trading Analysis System</h1>
+            <p>Professional Chart Analysis with Artificial Intelligence</p>
+        </div>
+
+        <div class="upload-section">
+            <h2 class="section-title">Upload Trading Chart</h2>
+            <div class="upload-area" id="dropArea">
+                <i>📊</i>
+                <h3>Drag & Drop your trading chart image here</h3>
+                <p>Supports Japanese candlestick charts from trading platforms</p>
+                <p>or</p>
+                <button class="upload-btn" id="uploadBtn">Select Chart Image</button>
+                <input type="file" id="fileInput" accept="image/*" style="display: none;">
+            </div>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <h2 class="section-title">Analysis Result</h2>
+            <div class="chart-display">
+                <img id="chartImage" class="chart-image" alt="Trading Chart">
+            </div>
+            <div class="analysis-result">
+                <div class="prediction" id="prediction"></div>
+                <div class="confidence" id="confidence"></div>
+                <div class="entry-time" id="entryTime"></div>
+                <div class="timer" id="timer"></div>
+            </div>
+        </div>
+
+        <div class="api-section">
+            <h2 class="section-title">Computer Vision Analysis</h2>
+            <p>Real-time candlestick pattern recognition</p>
+            <p>Professional trading signals with confidence levels</p>
+        </div>
+
+        <footer>
+            <p>AI-Powered Trading Analysis System | Professional Grade Chart Recognition</p>
+            <p>All analysis results are automatically cleared after 10 seconds for privacy</p>
+        </footer>
+    </div>
+
+    <!-- Load TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.11.0/dist/tf.min.js"></script>
+    <script src="trading-analysis-engine.js"></script>
+</body>
+</html>
